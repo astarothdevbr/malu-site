@@ -1,0 +1,7 @@
+# Ferramentas de design (screenshots, relatórios e estado local)
+.impeccable/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
