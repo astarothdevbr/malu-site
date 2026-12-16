@@ -3,416 +3,490 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <title>Malu Banho e Tosa | Banho, tosa e hotelzinho em Uberlândia</title>
+    <meta name="description" content="Banho, tosa bebê, tosa higiênica, hidratação, hotelzinho e creche para pets no bairro Granada, Uberlândia. Atendimento com hora marcada pela Renata e o Luiz. Nota 4,9 no Google.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#1B1026">
+    <meta name="geo.region" content="BR-MG">
+    <meta name="geo.placename" content="Uberlândia">
+    <meta name="geo.position" content="-18.9535625;-48.2506473">
 
-    <meta name="description" content="Banho, tosa, hidratação, hotelzinho e creche para o seu pet, com hora marcada no bairro Granada, Uberlândia. Fale com a Renata e o Luiz pelo WhatsApp.">
-    <meta name="theme-color" content="#542477">
-
-    <!-- CONFIRMAR: trocar as URLs relativas por absolutas (https://seudominio.com.br/...) ao publicar -->
+    <!-- CONFIRMAR: ao publicar, trocar SEU-DOMINIO pelo domínio real (canonical, og:url, og:image, sitemap e robots) -->
+    <link rel="canonical" href="https://SEU-DOMINIO/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Malu Banho e Tosa">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Malu Banho e Tosa | Uberlândia">
+    <meta property="og:url" content="https://SEU-DOMINIO/">
+    <meta property="og:title" content="Malu Banho e Tosa | Banho e tosa em Uberlândia">
     <meta property="og:description" content="Banho, tosa e hotelzinho com hora marcada no bairro Granada. Fale com a Renata e o Luiz pelo WhatsApp.">
-    <meta property="og:image" content="Imagens/spitz-feliz.jpg">
+    <meta property="og:image" content="https://SEU-DOMINIO/Imagens/og-malu.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Spitz alaranjado sorrindo ao lado do nome Malu Banho e Tosa">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="Imagens/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
 
-    <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preload" href="fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-    <script src="scroll.js" defer></script>
+
+    <script src="js/boot.js"></script>
+    <script src="js/lenis.min.js" defer></script>
+    <script src="js/main.js" defer></script>
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "PetGroomer",
-      "name": "Malu Banho e Tosa",
-      "description": "Banho, tosa, hidratação, hotelzinho e creche para pets em Uberlândia.",
-      "telephone": "+5534992696754",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "101"
-      },
-      "image": "Imagens/spitz-feliz.jpg",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Rua Algas Marinhas, 265",
-        "addressLocality": "Uberlândia",
-        "addressRegion": "MG",
-        "postalCode": "38410-668",
-        "addressCountry": "BR",
-        "addressNeighborhood": "Granada"
-      },
-      "sameAs": ["https://www.instagram.com/malu.banhoetosa/"]
+      "@graph": [
+        {
+          "@type": ["PetGroomer", "LocalBusiness"],
+          "@id": "https://SEU-DOMINIO/#negocio",
+          "name": "Malu Banho e Tosa",
+          "alternateName": "Banho e Tosa Malu",
+          "description": "Pet shop de banho e tosa no bairro Granada, em Uberlândia (MG). Atende com hora marcada e oferece banho, tosa bebê, tosa geral e higiênica, hidratação, hotelzinho e creche para cães. O atendimento é feito pelo casal Renata e Luiz.",
+          "url": "https://SEU-DOMINIO/",
+          "image": "https://SEU-DOMINIO/Imagens/spitz-feliz.jpg",
+          "logo": "https://SEU-DOMINIO/Imagens/apple-touch-icon.png",
+          "telephone": "+55-34-99269-6754",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Algas Marinhas, 265",
+            "addressLocality": "Uberlândia",
+            "addressRegion": "MG",
+            "postalCode": "38410-668",
+            "addressCountry": "BR"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -18.9535625,
+            "longitude": -48.2506473
+          },
+          "hasMap": "https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04",
+          "areaServed": [
+            { "@type": "Place", "name": "Granada, Uberlândia - MG" },
+            { "@type": "City", "name": "Uberlândia" }
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+55-34-99269-6754",
+              "contactType": "customer service",
+              "name": "Luiz",
+              "availableLanguage": "Portuguese"
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+55-34-99177-6753",
+              "contactType": "customer service",
+              "name": "Renata",
+              "availableLanguage": "Portuguese"
+            }
+          ],
+          "employee": [
+            { "@type": "Person", "name": "Renata" },
+            { "@type": "Person", "name": "Luiz" }
+          ],
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "bestRating": "5",
+            "reviewCount": "101"
+          },
+          "review": [
+            {
+              "@type": "Review",
+              "author": { "@type": "Person", "name": "Analu" },
+              "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+              "reviewBody": "Eu amei o atendimento, muito atencioso e gentil, principalmente com minha xodó, minha cachorrinha. Nota dez e mais uma vez, obrigada pelo zelo com os pets!"
+            },
+            {
+              "@type": "Review",
+              "author": { "@type": "Person", "name": "Marcella Alves" },
+              "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+              "reviewBody": "Quero agradecer o casal pela estadia do meu Paçoca. Prestaram um serviço de excelência, muito cuidadosos e carinhosos com meu cachorrinho. Foi muito bem cuidado. Obrigada, estão de parabéns!"
+            }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Serviços da Malu Banho e Tosa",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Banho", "description": "Banho com higiene e carinho para deixar o pet limpo e confortável." } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tosa bebê", "description": "Tosa bebê com atenção ao conforto do pet." } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tosa geral e higiênica", "description": "Cuidados estéticos que ajudam na higiene e no bem-estar do pet." } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hidratação", "description": "Hidratação para a pelagem do pet." } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hotelzinho e creche", "description": "Hospedagem e creche para cães em ambiente familiar, com atenção durante toda a estadia." } }
+            ]
+          },
+          "potentialAction": {
+            "@type": "ReserveAction",
+            "name": "Agendar pelo WhatsApp",
+            "target": "https://wa.me/5534992696754"
+          },
+          "knowsLanguage": "pt-BR",
+          "sameAs": [
+            "https://www.instagram.com/malu.banhoetosa/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://SEU-DOMINIO/#site",
+          "url": "https://SEU-DOMINIO/",
+          "name": "Malu Banho e Tosa",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://SEU-DOMINIO/#negocio" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://SEU-DOMINIO/#duvidas",
+          "inLanguage": "pt-BR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quanto custa o banho e a tosa na Malu Banho e Tosa?",
+              "acceptedAnswer": { "@type": "Answer", "text": "O valor depende do porte do pet e do serviço escolhido. Mande o porte e o serviço desejado pelo WhatsApp (34) 99269-6754 e a Malu responde com o valor antes de você agendar." }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto tempo o pet fica no atendimento?",
+              "acceptedAnswer": { "@type": "Answer", "text": "O tempo é combinado junto com o horário, para o tutor saber quando buscar. Cada pet tem seu ritmo e ele é respeitado." }
+            },
+            {
+              "@type": "Question",
+              "name": "Como funciona o hotelzinho e a creche?",
+              "acceptedAnswer": { "@type": "Answer", "text": "O pet fica em ambiente familiar, com atenção durante toda a estadia. Envie as datas e as necessidades do pet pelo WhatsApp para confirmar a disponibilidade." }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso levar carteira de vacinação?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Fale com a Malu antes da estadia para combinar os cuidados e a documentação necessários para o seu pet." }
+            },
+            {
+              "@type": "Question",
+              "name": "Onde fica a Malu Banho e Tosa?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Na Rua Algas Marinhas, 265, bairro Granada, Uberlândia (MG), CEP 38410-668. O atendimento é com hora marcada." }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
 
 <body>
 
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-estrela" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z" fill="currentColor"/></symbol>
+        <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.9-1.6-2-1-1 .9a4.6 4.6 0 0 1-2.2-2.2l.9-1-1-2Z" fill="currentColor"/></symbol>
+    </svg>
+
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
     <!-- CABEÇALHO -->
-    <header class="header" id="inicio">
+    <header class="header" data-header>
+        <div class="header-in">
 
-        <a class="logo" href="index.html" aria-label="Malu Banho e Tosa, página inicial">
-            <span class="logo-icon" aria-hidden="true">M</span>
+            <a class="logo" href="index.html" aria-label="Malu Banho e Tosa, página inicial">
+                <span class="logo-marca" aria-hidden="true">M</span>
+                <span class="logo-texto">
+                    <strong>Malu</strong>
+                    <small>Banho e Tosa</small>
+                </span>
+            </a>
 
-            <span class="logo-text">
-                <strong>Malu</strong>
-                <small>Banho e Tosa</small>
-            </span>
-        </a>
-
-        <nav class="nav" aria-label="Navegação principal">
-            <a href="index.html">Início</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#essencia">Nossa essência</a>
-            <a href="contato.html">Contato</a>
-        </nav>
-
-        <details class="menu-mobile">
-            <summary>Menu</summary>
-            <nav aria-label="Navegação principal no celular">
-                <a href="index.html">Início</a>
+            <nav class="nav" aria-label="Navegação principal">
                 <a href="#servicos">Serviços</a>
                 <a href="#essencia">Nossa essência</a>
+                <a href="#avaliacoes">Avaliações</a>
                 <a href="#duvidas">Dúvidas</a>
                 <a href="contato.html">Contato</a>
             </nav>
-        </details>
 
-        <a
-            class="botao botao-nav"
-            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
-        </a>
+            <a class="botao botao--claro botao--pequeno" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">
+                <span>Agendar</span>
+                <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
+            </a>
 
+            <details class="menu-mobile">
+                <summary aria-label="Abrir menu"><span class="menu-linhas" aria-hidden="true"></span><span class="menu-rotulo">Menu</span></summary>
+                <nav aria-label="Navegação principal no celular">
+                    <a href="#servicos">Serviços</a>
+                    <a href="#essencia">Nossa essência</a>
+                    <a href="#avaliacoes">Avaliações</a>
+                    <a href="#duvidas">Dúvidas</a>
+                    <a href="contato.html">Contato</a>
+                </nav>
+            </details>
+
+        </div>
     </header>
 
 
     <main id="conteudo">
 
-        <!-- PALCO DE ROLAGEM: O PASSEIO DO CÃOZINHO -->
-        <section class="palco" id="passeio" aria-labelledby="titulo-passeio">
+        <!-- PALCO: O PASSEIO DO CÃOZINHO -->
+        <section class="palco" id="inicio" aria-labelledby="titulo-inicio">
             <div class="palco-pin">
 
                 <div class="palco-copia">
 
-                    <h1 id="titulo-passeio">
-                        Banho e tosa em Uberlândia,<br>
-                        com <em>hora marcada</em>.
+                    <h1 id="titulo-inicio" class="titulo-hero" data-linhas>
+                        <span class="linha"><span>Banho e tosa</span></span>
+                        <span class="linha"><span>em Uberlândia,</span></span>
+                        <span class="linha"><span>com <em>hora marcada.</em></span></span>
                     </h1>
 
-                    <p class="hero-resumo">
-                        A Renata e o Luiz recebem seu pet para banho, tosa,
-                        hidratação e hotelzinho, com carinho em cada detalhe.
+                    <p class="hero-resumo" data-entra>
+                        A Renata e o Luiz recebem seu pet no bairro Granada para banho,
+                        tosa, hidratação e hotelzinho, com carinho em cada detalhe.
                     </p>
 
-                    <div class="hero-botoes">
-
-                        <a
-                            class="botao botao--claro"
-                            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
+                    <div class="hero-acoes" data-entra>
+                        <a class="botao botao--claro" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">
+                            <span>Agendar pelo WhatsApp</span>
+                            <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
                         </a>
-
-                        <a class="botao botao--fantasma" href="#servicos">
-                            Conheça os serviços
-                        </a>
-
+                        <a class="botao botao--fantasma" href="#servicos">Conheça os serviços</a>
                     </div>
 
-                    <p class="palco-prova">
-                        <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">★★★★★</span>
-                        <span>4,9 de 5 · 101 avaliações no Google</span>
-                        <span class="palco-prova-sep" aria-hidden="true">·</span>
-                        <a
-                            href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Ver avaliações
-                        </a>
-                    </p>
+                    <a class="hero-prova" data-entra href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu" target="_blank" rel="noopener noreferrer">
+                        <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">
+                            <svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg>
+                        </span>
+                        <span><strong>4,9</strong> · 101 avaliações no Google</span>
+                    </a>
 
                 </div>
 
-                <aside class="rota-painel" aria-live="polite">
-                    <h2 class="rota-titulo">Banho</h2>
-                    <p class="rota-texto">Higiene e carinho para deixar seu pet limpinho e confortável.</p>
-                    <a
-                        class="rota-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Agendar banho ↗
+                <aside class="rota-painel" aria-label="Serviços do passeio">
+                    <p class="rota-indice">
+                        <span class="rota-num">01</span><span class="rota-total">/ 04</span>
+                    </p>
+                    <div class="rota-janela" aria-live="polite">
+                        <div class="rota-conteudo">
+                            <h2 class="rota-titulo">Banho</h2>
+                            <p class="rota-texto">Higiene e carinho para deixar seu pet limpinho e confortável.</p>
+                        </div>
+                    </div>
+                    <a class="rota-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho." target="_blank" rel="noopener noreferrer">
+                        <span class="rota-cta">Agendar banho</span>
+                        <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
                     </a>
-                    <p class="rota-indice"><span class="rota-num">01</span> / 04 — o passeio</p>
                     <p class="rota-barras" aria-hidden="true">
-                        <span class="ativo"></span><span></span><span></span><span></span>
+                        <span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span>
                     </p>
                 </aside>
 
                 <div class="palco-trilha" aria-hidden="true">
 
-                    <!-- rota larga: desktop -->
                     <svg class="rota-svg rota-svg--desktop" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax meet" focusable="false">
-                        <g class="rota-fantasma">
-                            <path d="M 70 330 C 170 360 250 280 360 280 C 470 280 520 190 650 200 C 770 210 820 320 940 320 C 1030 320 1080 250 1120 200" />
-                        </g>
+                        <path class="rota-fantasma" d="M 70 330 C 170 360 250 280 360 280 C 470 280 520 190 650 200 C 770 210 820 320 940 320 C 1030 320 1070 300 1120 270" />
                         <g class="rota-pernas">
                             <path class="perna" pathLength="1" d="M 70 330 C 170 360 250 280 360 280" />
                             <path class="perna" pathLength="1" d="M 360 280 C 470 280 520 190 650 200" />
                             <path class="perna" pathLength="1" d="M 650 200 C 770 210 820 320 940 320" />
-                            <path class="perna" pathLength="1" d="M 940 320 C 1030 320 1080 250 1120 200" />
+                            <path class="perna" pathLength="1" d="M 940 320 C 1030 320 1070 300 1120 270" />
                         </g>
-
+                        <g class="rota-paradas">
+                            <circle cx="360" cy="280" r="6" /><circle cx="650" cy="200" r="6" /><circle cx="940" cy="320" r="6" /><circle cx="1120" cy="270" r="6" />
+                        </g>
                         <g class="rota-cao" transform="translate(70 330)">
-                            <ellipse class="cao-sombra" cx="0" cy="4" rx="86" ry="11" />
+                            <ellipse class="cao-sombra" cx="0" cy="4" rx="80" ry="10" />
                             <image href="Imagens/spitz-feliz.webp" x="-92" y="-206" width="185" height="206" preserveAspectRatio="xMidYMax meet" />
-                        </g></svg>
-
-                    <!-- rota compacta: celular -->
-                    <svg class="rota-svg rota-svg--mobile" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid meet" focusable="false">
-                        <g class="rota-fantasma">
-                            <path d="M 110 300 C 160 320 180 280 220 280 C 280 280 290 200 340 180 C 390 170 400 240 440 250 C 460 220 470 190 480 170" />
                         </g>
+                    </svg>
+
+                    <svg class="rota-svg rota-svg--mobile" viewBox="0 0 480 360" preserveAspectRatio="xMidYMax meet" focusable="false">
+                        <path class="rota-fantasma" d="M 100 300 C 150 320 170 285 205 280 C 260 272 255 200 295 190 C 340 180 335 250 372 250 C 388 250 385 205 392 185" />
                         <g class="rota-pernas">
-                            <path class="perna" pathLength="1" d="M 110 300 C 160 320 180 280 220 280" />
-                            <path class="perna" pathLength="1" d="M 220 280 C 280 280 290 200 340 180" />
-                            <path class="perna" pathLength="1" d="M 340 180 C 390 170 400 240 440 250" />
-                            <path class="perna" pathLength="1" d="M 440 250 C 460 220 470 190 480 170" />
+                            <path class="perna" pathLength="1" d="M 100 300 C 150 320 170 285 205 280" />
+                            <path class="perna" pathLength="1" d="M 205 280 C 260 272 255 200 295 190" />
+                            <path class="perna" pathLength="1" d="M 295 190 C 340 180 335 250 372 250" />
+                            <path class="perna" pathLength="1" d="M 372 250 C 388 250 385 205 392 185" />
                         </g>
-
-                        <g class="rota-cao" transform="translate(110 300)">
-                            <ellipse class="cao-sombra" cx="0" cy="4" rx="86" ry="11" />
+                        <g class="rota-paradas">
+                            <circle cx="205" cy="280" r="5" /><circle cx="295" cy="190" r="5" /><circle cx="372" cy="250" r="5" /><circle cx="392" cy="185" r="5" />
+                        </g>
+                        <g class="rota-cao" transform="translate(100 300)">
+                            <ellipse class="cao-sombra" cx="0" cy="4" rx="80" ry="10" />
                             <image href="Imagens/spitz-feliz.webp" x="-92" y="-206" width="185" height="206" preserveAspectRatio="xMidYMax meet" />
-                        </g></svg>
+                        </g>
+                    </svg>
 
                 </div>
 
-                <div class="palco-apron" aria-hidden="true"></div>
-
             </div>
         </section>
+
+
+        <!-- FAIXA EM MOVIMENTO -->
+        <div class="faixa" aria-hidden="true">
+            <div class="faixa-trilho" data-faixa>
+                <span>Banho</span><i></i><span>Tosa bebê</span><i></i><span>Tosa higiênica</span><i></i><span>Hidratação</span><i></i><span>Hotelzinho</span><i></i><span>Creche</span><i></i>
+                <span>Banho</span><i></i><span>Tosa bebê</span><i></i><span>Tosa higiênica</span><i></i><span>Hidratação</span><i></i><span>Hotelzinho</span><i></i><span>Creche</span><i></i>
+            </div>
+        </div>
 
 
         <!-- SERVIÇOS -->
-        <section class="servicos" id="servicos">
+        <section class="servicos secao" id="servicos" aria-labelledby="titulo-servicos">
 
-            <div class="secao-cabecalho" data-reveal>
-                <span class="secao-regra" aria-hidden="true"></span>
-
-                <h2>
-                    Nossos serviços<br>
-                    <em>para o seu melhor amigo.</em>
+            <div class="secao-topo">
+                <h2 id="titulo-servicos" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Nossos serviços</span></span>
+                    <span class="linha"><span><em>para o seu melhor amigo.</em></span></span>
                 </h2>
-
-                <p>
-                    Cuidado, carinho e bem-estar em cada atendimento.
-                    Escolha o serviço e fale direto com a Malu.
+                <p class="secao-intro" data-revela>
+                    Cuidado, carinho e bem-estar em cada atendimento. Escolha o serviço
+                    e fale direto com a Renata e o Luiz pelo WhatsApp.
                 </p>
             </div>
 
-            <div class="servicos-lista" data-reveal>
+            <ul class="servicos-lista" role="list">
 
-                <article class="servico-card">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Banho</h3>
-                        <p>Higiene e carinho para deixar seu pet limpinho e confortável.</p>
-                        <span class="servico-cta">Agendar banho <span aria-hidden="true">↗</span></span>
+                <li class="servico" data-revela>
+                    <a class="servico-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho." target="_blank" rel="noopener noreferrer">
+                        <h3 class="servico-nome">Banho</h3>
+                        <p class="servico-texto">Higiene e carinho para deixar seu pet limpinho e confortável.</p>
+                        <span class="servico-cta"><span>Agendar banho</span><svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
                     </a>
-                </article>
+                </li>
 
-                <article class="servico-card">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20tosa%20beb%C3%AA."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Tosa bebê</h3>
-                        <p>Um visual encantador com atenção ao conforto do seu pet.</p>
-                        <span class="servico-cta">Falar sobre tosa bebê <span aria-hidden="true">↗</span></span>
+                <li class="servico" data-revela>
+                    <a class="servico-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20tosa%20beb%C3%AA." target="_blank" rel="noopener noreferrer">
+                        <h3 class="servico-nome">Tosa bebê</h3>
+                        <p class="servico-texto">Um visual encantador, com atenção ao conforto do seu pet.</p>
+                        <span class="servico-cta"><span>Falar sobre tosa bebê</span><svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
                     </a>
-                </article>
+                </li>
 
-                <article class="servico-card">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20tosa."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Tosa geral e higiênica</h3>
-                        <p>Cuidados estéticos que ajudam na higiene e no bem-estar.</p>
-                        <span class="servico-cta">Falar sobre tosa <span aria-hidden="true">↗</span></span>
+                <li class="servico" data-revela>
+                    <a class="servico-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20tosa." target="_blank" rel="noopener noreferrer">
+                        <h3 class="servico-nome">Tosa geral e higiênica</h3>
+                        <p class="servico-texto">Cuidados estéticos que ajudam na higiene e no bem-estar.</p>
+                        <span class="servico-cta"><span>Falar sobre tosa</span><svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
                     </a>
-                </article>
+                </li>
 
-                <article class="servico-card">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20hidrata%C3%A7%C3%A3o."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Hidratação</h3>
-                        <p>Um cuidado extra para a pelagem do seu companheiro.</p>
-                        <span class="servico-cta">Falar sobre hidratação <span aria-hidden="true">↗</span></span>
+                <li class="servico" data-revela>
+                    <a class="servico-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20hidrata%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">
+                        <h3 class="servico-nome">Hidratação</h3>
+                        <p class="servico-texto">Um cuidado extra para a pelagem do seu companheiro.</p>
+                        <span class="servico-cta"><span>Falar sobre hidratação</span><svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
                     </a>
-                </article>
+                </li>
 
-                <article class="servico-card">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Hotelzinho%20Malu."
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Hotelzinho e creche</h3>
-                        <p>Ambiente familiar, com atenção e carinho durante a estadia.</p>
-                        <span class="servico-cta">Consultar datas <span aria-hidden="true">↗</span></span>
+                <li class="servico" data-revela>
+                    <a class="servico-link" href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Hotelzinho%20Malu." target="_blank" rel="noopener noreferrer">
+                        <h3 class="servico-nome">Hotelzinho e creche</h3>
+                        <p class="servico-texto">Ambiente familiar, com atenção e carinho durante toda a estadia.</p>
+                        <span class="servico-cta"><span>Consultar datas</span><svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
                     </a>
-                </article>
+                </li>
 
-                <article class="servico-card servico-card--ajuda">
-                    <a
-                        class="servico-link"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20N%C3%A3o%20sei%20qual%20servi%C3%A7o%20meu%20pet%20precisa.%20Pode%20me%20ajudar%3F"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <h3>Não sabe qual escolher?</h3>
-                        <p>Conta pra gente o porte, a pelagem e o que você precisa. A gente indica.</p>
-                        <span class="servico-cta">Falar com a Malu <span aria-hidden="true">↗</span></span>
-                    </a>
-                </article>
+            </ul>
 
-            </div>
+            <p class="servicos-ajuda" data-revela>
+                Não sabe qual escolher? Conta o porte e a pelagem do seu pet que a gente indica.
+                <a href="https://wa.me/5534992696754?text=Ol%C3%A1!%20N%C3%A3o%20sei%20qual%20servi%C3%A7o%20meu%20pet%20precisa.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer">Pedir indicação</a>
+            </p>
 
         </section>
 
 
-        <!-- SOBRE A MALU -->
-        <section class="sobre" id="essencia">
+        <!-- NOSSA ESSÊNCIA -->
+        <section class="essencia secao" id="essencia" aria-labelledby="titulo-essencia">
 
-            <div class="sobre-texto" data-reveal>
-                <h2>
-                    Seu pet merece<br>
-                    <em>cuidado de verdade.</em>
-                </h2>
-
-                <p>
-                    Na Malu Banho e Tosa, seu pet recebe cuidado, carinho,
-                    segurança e atenção em cada atendimento. É a Renata e o Luiz
-                    quem recebem, atendem e devolvem seu melhor amigo. O mesmo
-                    casal que os clientes citam nas avaliações.
-                </p>
-
-                <p>
-                    Nosso objetivo é oferecer uma experiência acolhedora para você
-                    e para quem faz parte da sua família.
-                </p>
-
-                <a
-                    class="botao"
-                    href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Queria%20conhecer%20melhor%20o%20trabalho%20da%20Malu."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Fale com a Malu <span aria-hidden="true">↗</span>
-                </a>
-            </div>
-
-            <figure class="sobre-figura" data-reveal style="--i: 1">
-                <img
-                    src="Imagens/spitz-feliz.jpg"
-                    alt="Spitz da Malu Banho e Tosa, de língua de fora, com uma coroa desenhada na cabeça"
-                    width="1080"
-                    height="1080"
-                    loading="lazy"
-                >
+            <figure class="essencia-figura" data-mascara>
+                <div class="essencia-foto" data-paralaxe>
+                    <img src="Imagens/spitz-feliz.jpg" alt="Spitz alaranjado da Malu Banho e Tosa, de língua de fora, com uma coroa desenhada na cabeça" width="1080" height="1080" loading="lazy" decoding="async">
+                </div>
                 <!-- CONFIRMAR: substituir pelo retrato real do casal ou do espaço, sem texto embutido -->
                 <figcaption>Malu Banho e Tosa · Granada, Uberlândia</figcaption>
             </figure>
+
+            <div class="essencia-texto">
+                <h2 id="titulo-essencia" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Seu pet merece</span></span>
+                    <span class="linha"><span><em>cuidado de verdade.</em></span></span>
+                </h2>
+
+                <p data-revela>
+                    Na Malu Banho e Tosa, seu pet recebe cuidado, carinho, segurança e
+                    atenção em cada atendimento. São a Renata e o Luiz que recebem,
+                    atendem e devolvem seu melhor amigo: o mesmo casal que os clientes
+                    citam nas avaliações.
+                </p>
+
+                <p data-revela>
+                    Nosso objetivo é oferecer uma experiência acolhedora para você e
+                    para quem faz parte da sua família.
+                </p>
+
+                <dl class="essencia-fatos" data-revela>
+                    <div><dt>Nota no Google</dt><dd>4,9 de 5</dd></div>
+                    <div><dt>Avaliações</dt><dd>101</dd></div>
+                    <div><dt>Atendimento</dt><dd>Hora marcada</dd></div>
+                </dl>
+
+                <a class="botao" data-revela href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Queria%20conhecer%20melhor%20o%20trabalho%20da%20Malu." target="_blank" rel="noopener noreferrer">
+                    <span>Fale com a Malu</span>
+                    <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
+                </a>
+            </div>
 
         </section>
 
 
         <!-- AVALIAÇÕES -->
-        <section class="avaliacoes" id="avaliacoes">
+        <section class="avaliacoes secao" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
 
-            <div class="secao-cabecalho" data-reveal>
-                <span class="secao-regra" aria-hidden="true"></span>
-
-                <h2>
-                    Quem conhece,<br>
-                    <em>confia.</em>
+            <div class="secao-topo">
+                <h2 id="titulo-avaliacoes" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Quem conhece,</span></span>
+                    <span class="linha"><span><em>confia.</em></span></span>
                 </h2>
 
-                <a
-                    class="avaliacoes-nota"
-                    href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">★★★★★</span>
-                    4,9 de 5 · 101 avaliações no Google <span aria-hidden="true">↗</span>
+                <a class="avaliacoes-nota" data-revela href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu" target="_blank" rel="noopener noreferrer">
+                    <span class="nota-grande">4,9</span>
+                    <span class="nota-detalhe">
+                        <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">
+                            <svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg>
+                        </span>
+                        <span>101 avaliações no Google <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
+                    </span>
                 </a>
             </div>
 
-            <div class="avaliacoes-lista" data-reveal>
+            <div class="avaliacoes-lista">
 
-                <figure class="avaliacao">
-                    <img
-                        src="Imagens/analu.webp"
-                        alt="Cachorrinha da Analu em ensaio de Páscoa"
-                        width="880"
-                        height="1168"
-                        loading="lazy"
-                    >
+                <figure class="avaliacao" data-revela>
                     <blockquote>
-                        “Eu amei o atendimento, muito atencioso e gentil,
-                        principalmente com minha xodó, minha cachorrinha.
-                        Nota dez e mais uma vez, obrigada pelo zelo com os pets! ❤”
+                        <p>“Eu amei o atendimento, muito atencioso e gentil, principalmente com minha xodó, minha cachorrinha. Nota dez e mais uma vez, obrigada pelo zelo com os pets!”</p>
                     </blockquote>
-                    <figcaption>— Analu</figcaption>
+                    <figcaption>
+                        <img src="Imagens/analu-avatar.webp" alt="" width="128" height="128" loading="lazy" decoding="async">
+                        <span><strong>Analu</strong><small>Cliente no Google</small></span>
+                    </figcaption>
                 </figure>
 
-                <figure class="avaliacao">
-                    <img
-                        src="Imagens/pacoca.webp"
-                        alt="Paçoca, o cachorrinho da Marcella"
-                        width="720"
-                        height="1280"
-                        loading="lazy"
-                    >
+                <figure class="avaliacao" data-revela>
                     <blockquote>
-                        “Quero agradecer o casal pela estadia do meu Paçoca.
-                        Prestaram um serviço de excelência, muito cuidadosos
-                        e carinhosos com meu cachorrinho. Foi muito bem cuidado.
-                        Obrigada, estão de parabéns!”
+                        <p>“Quero agradecer o casal pela estadia do meu Paçoca. Prestaram um serviço de excelência, muito cuidadosos e carinhosos com meu cachorrinho. Foi muito bem cuidado. Obrigada, estão de parabéns!”</p>
                     </blockquote>
-                    <figcaption>— Marcella Alves</figcaption>
+                    <figcaption>
+                        <img src="Imagens/pacoca-avatar.webp" alt="" width="128" height="128" loading="lazy" decoding="async">
+                        <span><strong>Marcella Alves</strong><small>Tutora do Paçoca · hotelzinho</small></span>
+                    </figcaption>
                 </figure>
 
             </div>
@@ -421,52 +495,41 @@
 
 
         <!-- PERGUNTAS FREQUENTES -->
-        <section class="faq" id="duvidas">
+        <section class="faq secao" id="duvidas" aria-labelledby="titulo-duvidas">
 
-            <div class="secao-cabecalho" data-reveal>
-                <span class="secao-regra" aria-hidden="true"></span>
-
-                <h2>
-                    Antes de agendar,<br>
-                    <em>as dúvidas mais comuns.</em>
+            <div class="secao-topo">
+                <h2 id="titulo-duvidas" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Antes de agendar,</span></span>
+                    <span class="linha"><span><em>as dúvidas mais comuns.</em></span></span>
                 </h2>
             </div>
 
-            <div class="faq-lista" data-reveal>
+            <div class="faq-lista" data-revela>
 
                 <!-- CONFIRMAR: respostas de preço, duração e vacinas com a dona -->
-                <details class="faq-item">
-                    <summary>Quanto custa o banho e a tosa?</summary>
-                    <p>
-                        O valor depende do porte do pet e do serviço escolhido.
-                        Mande o porte e o serviço desejado no WhatsApp que a
-                        gente responde com o valor antes de você agendar.
-                    </p>
+                <details class="faq-item" name="faq">
+                    <summary><h3>Quanto custa o banho e a tosa?</h3><svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                    <div class="faq-resposta"><p>O valor depende do porte do pet e do serviço escolhido. Mande o porte e o serviço desejado no WhatsApp que a gente responde com o valor antes de você agendar.</p></div>
                 </details>
 
-                <details class="faq-item">
-                    <summary>Quanto tempo meu pet fica no atendimento?</summary>
-                    <p>
-                        Combinamos o tempo junto com o horário, para você saber
-                        quando buscar. Cada pet tem seu ritmo e a gente respeita isso.
-                    </p>
+                <details class="faq-item" name="faq">
+                    <summary><h3>Quanto tempo meu pet fica no atendimento?</h3><svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                    <div class="faq-resposta"><p>Combinamos o tempo junto com o horário, para você saber quando buscar. Cada pet tem seu ritmo e a gente respeita isso.</p></div>
                 </details>
 
-                <details class="faq-item">
-                    <summary>Como funciona o hotelzinho e a creche?</summary>
-                    <p>
-                        Seu pet fica em ambiente familiar, com atenção durante
-                        toda a estadia. Conte as datas e as necessidades dele no
-                        WhatsApp para a gente confirmar disponibilidade.
-                    </p>
+                <details class="faq-item" name="faq">
+                    <summary><h3>Como funciona o hotelzinho e a creche?</h3><svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                    <div class="faq-resposta"><p>Seu pet fica em ambiente familiar, com atenção durante toda a estadia. Conte as datas e as necessidades dele no WhatsApp para a gente confirmar disponibilidade.</p></div>
                 </details>
 
-                <details class="faq-item">
-                    <summary>Preciso levar carteira de vacinação?</summary>
-                    <p>
-                        Fale com a gente antes da estadia para combinarmos os
-                        cuidados e a documentação necessários para o seu pet.
-                    </p>
+                <details class="faq-item" name="faq">
+                    <summary><h3>Preciso levar carteira de vacinação?</h3><svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                    <div class="faq-resposta"><p>Fale com a gente antes da estadia para combinarmos os cuidados e a documentação necessários para o seu pet.</p></div>
+                </details>
+
+                <details class="faq-item" name="faq">
+                    <summary><h3>Onde fica a Malu Banho e Tosa?</h3><svg class="icone" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+                    <div class="faq-resposta"><p>Na Rua Algas Marinhas, 265, bairro Granada, Uberlândia (MG), CEP 38410-668. O atendimento é com hora marcada. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Malu+Banho+e+Tosa%2C+R.+Algas+Marinhas%2C+265%2C+Granada%2C+Uberl%C3%A2ndia+-+MG%2C+38410-668" target="_blank" rel="noopener noreferrer">Ver rota no Google Maps</a>.</p></div>
                 </details>
 
             </div>
@@ -474,50 +537,47 @@
         </section>
 
 
-        <!-- CONTATO -->
-        <section class="contato" id="contato">
+        <!-- AGENDAR -->
+        <section class="contato secao" id="contato" aria-labelledby="titulo-contato">
 
-            <div class="secao-cabecalho" data-reveal>
-                <span class="secao-regra" aria-hidden="true"></span>
-
-                <h2>
-                    Vamos cuidar do<br>
-                    <em>seu melhor amigo?</em>
+            <div class="contato-lado">
+                <h2 id="titulo-contato" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Vamos cuidar do</span></span>
+                    <span class="linha"><span><em>seu melhor amigo?</em></span></span>
                 </h2>
 
-                <p>
+                <p class="secao-intro" data-revela>
                     Agende pelo WhatsApp ou mande seus dados pelo formulário:
                     a mensagem já chega pronta para a gente.
                 </p>
+
+                <dl class="contato-fatos" data-revela>
+                    <div>
+                        <dt>WhatsApp</dt>
+                        <dd>
+                            <a href="https://wa.me/5534992696754" target="_blank" rel="noopener noreferrer">(34) 99269-6754 · Luiz</a><br>
+                            <a href="https://wa.me/5534991776753" target="_blank" rel="noopener noreferrer">(34) 99177-6753 · Renata</a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Endereço</dt>
+                        <dd>Rua Algas Marinhas, 265<br>Granada · Uberlândia – MG<br>CEP 38410-668</dd>
+                    </div>
+                    <div>
+                        <dt>Atendimento</dt>
+                        <dd>Com hora marcada<br>Seg a sáb · consulte os horários</dd>
+                    </div>
+                    <div>
+                        <dt>Instagram</dt>
+                        <dd><a href="https://www.instagram.com/malu.banhoetosa/" target="_blank" rel="noopener noreferrer">@malu.banhoetosa</a></dd>
+                    </div>
+                </dl>
             </div>
 
-            <dl class="contato-fatos" data-reveal>
-                <div>
-                    <dt>WhatsApp</dt>
-                    <dd>
-                        <a href="https://wa.me/5534992696754">(34) 99269-6754 · Luiz</a>
-                        <a href="https://wa.me/5534992696753">(34) 99177-6753 · Renata</a>
-                    </dd>
-                </div>
-                <div>
-                    <dt>Endereço</dt>
-                    <dd>Rua Algas Marinhas, 265<br>Granada · Uberlândia – MG<br>CEP 38410-668</dd>
-                </div>
-                <div>
-                    <dt>Atendimento</dt>
-                    <dd>Com hora marcada<br>Seg a sáb · consulte os horários</dd>
-                </div>
-                <div>
-                    <dt>Instagram</dt>
-                    <dd><a href="https://www.instagram.com/malu.banhoetosa/">@malu.banhoetosa</a></dd>
-                </div>
-            </dl>
+            <form class="agendar" id="form-agendar" novalidate data-revela>
 
-            <form class="agendar" id="form-agendar" novalidate data-reveal>
-
-                <p class="agendar-dica">
-                    Campos com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.
-                </p>
+                <p class="agendar-titulo">Pedir horário</p>
+                <p class="agendar-dica">Campos com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.</p>
 
                 <div class="campo">
                     <label for="nome">Seu nome <span class="obrigatorio" aria-hidden="true">*</span></label>
@@ -562,22 +622,21 @@
                 </div>
 
                 <button class="botao" type="submit">
-                    Enviar pelo WhatsApp <span aria-hidden="true">↗</span>
+                    <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+                    <span>Enviar pelo WhatsApp</span>
                 </button>
 
                 <p class="agendar-erro" id="form-erro" role="alert" hidden></p>
 
                 <p class="agendar-aviso" id="form-aviso" role="status" aria-live="polite">
                     <span id="aviso-texto">Prefere sem formulário?</span>
-                    <a id="link-direto" href="https://wa.me/5534992696754">Chame direto no WhatsApp</a>
+                    <a id="link-direto" href="https://wa.me/5534992696754" target="_blank" rel="noopener noreferrer">Chame direto no WhatsApp</a>
                 </p>
 
                 <noscript>
                     <p class="agendar-aviso">
                         O formulário precisa de JavaScript. Sem ele,
-                        <a href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Malu.">
-                            agende direto no WhatsApp
-                        </a>.
+                        <a href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Malu.">agende direto no WhatsApp</a>.
                     </p>
                 </noscript>
 
@@ -590,116 +649,50 @@
 
     <!-- RODAPÉ -->
     <footer class="rodape">
+        <div class="rodape-in">
 
-        <div class="rodape-bloco">
-            <p class="rodape-nome">Malu Banho e Tosa</p>
-            <p class="rodape-frase">Cuidado especial. Amor em cada detalhe.</p>
-        </div>
+            <p class="rodape-marca" aria-hidden="true">Malu</p>
 
-        <div class="rodape-bloco">
-            <p>
-                <a href="https://wa.me/5534992696754">(34) 99269-6754 · Luiz</a><br>
-                <a href="https://wa.me/5534992696753">(34) 99177-6753 · Renata</a>
-            </p>
-            <p>
-                Rua Algas Marinhas, 265 · Granada<br>
-                Uberlândia – MG · 38410-668
-            </p>
-        </div>
+            <div class="rodape-grade">
+                <div class="rodape-bloco">
+                    <p class="rodape-nome">Malu Banho e Tosa</p>
+                    <p>Cuidado especial. Amor em cada detalhe.</p>
+                </div>
 
-        <div class="rodape-bloco">
-            <p>
-                <a href="index.html">Início</a> ·
-                <a href="index.html#servicos">Serviços</a> ·
-                <a href="index.html#essencia">Nossa essência</a> ·
-                <a href="contato.html">Contato</a>
-            </p>
-            <p>
-                <a href="https://www.instagram.com/malu.banhoetosa/">Instagram</a>
-            </p>
+                <div class="rodape-bloco">
+                    <p>
+                        <a href="https://wa.me/5534992696754" target="_blank" rel="noopener noreferrer">(34) 99269-6754 · Luiz</a><br>
+                        <a href="https://wa.me/5534991776753" target="_blank" rel="noopener noreferrer">(34) 99177-6753 · Renata</a>
+                    </p>
+                    <address>
+                        Rua Algas Marinhas, 265 · Granada<br>
+                        Uberlândia – MG · 38410-668
+                    </address>
+                </div>
+
+                <nav class="rodape-bloco" aria-label="Rodapé">
+                    <a href="index.html">Início</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#essencia">Nossa essência</a>
+                    <a href="contato.html">Contato</a>
+                    <a href="https://www.instagram.com/malu.banhoetosa/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </nav>
+            </div>
+
             <p class="rodape-copy">© 2026 Malu Banho e Tosa. Todos os direitos reservados.</p>
-        </div>
 
+        </div>
     </footer>
 
 
     <!-- AÇÕES FIXAS NO CELULAR -->
     <div class="barra-mobile">
-        <a
-            class="botao"
-            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            WhatsApp
+        <a class="botao botao--claro" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">
+            <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+            <span>WhatsApp</span>
         </a>
-        <a class="botao botao--contorno" href="#contato">Agendar</a>
+        <a class="botao botao--fantasma" href="#contato">Pedir horário</a>
     </div>
-
-
-    <script>
-        (function () {
-            var form = document.getElementById('form-agendar');
-            if (!form) return;
-
-            var WA = 'https://wa.me/5534992696754';
-            var erro = document.getElementById('form-erro');
-            var avisoTexto = document.getElementById('aviso-texto');
-            var link = document.getElementById('link-direto');
-            var nomeEl = document.getElementById('nome');
-            var petEl = document.getElementById('pet');
-
-            function validar(campo, preenchido) {
-                if (preenchido) {
-                    campo.removeAttribute('aria-invalid');
-                } else {
-                    campo.setAttribute('aria-invalid', 'true');
-                }
-            }
-
-            form.addEventListener('submit', function (event) {
-                event.preventDefault();
-
-                var dados = new FormData(form);
-                var nome = (dados.get('nome') || '').trim();
-                var pet = (dados.get('pet') || '').trim();
-                var faltando = [];
-
-                validar(nomeEl, nome);
-                validar(petEl, pet);
-                if (!nome) faltando.push(nomeEl);
-                if (!pet) faltando.push(petEl);
-
-                if (faltando.length > 0) {
-                    erro.hidden = false;
-                    erro.textContent = 'Falta preencher ' +
-                        (faltando.length === 2 ? 'seu nome e o nome do pet' : 'o campo obrigatório') +
-                        '. A mensagem sai completa assim.';
-                    faltando[0].focus();
-                    return;
-                }
-
-                erro.hidden = true;
-
-                var dia = (dados.get('dia') || '').trim();
-                var obs = (dados.get('obs') || '').trim();
-                var mensagem = 'Olá! Quero agendar na Malu.\n'
-                    + 'Nome: ' + nome + '\n'
-                    + 'Pet: ' + pet + '\n'
-                    + 'Serviço: ' + (dados.get('servico') || 'Não sei ainda') + '\n'
-                    + 'Quando: ' + (dia || 'a combinar') + ' · ' + dados.get('periodo')
-                    + (obs ? '\nObservação: ' + obs : '');
-
-                var url = WA + '?text=' + encodeURIComponent(mensagem);
-                var janela = window.open(url, '_blank', 'noopener');
-
-                link.href = url;
-                avisoTexto.textContent = janela
-                    ? 'Abrimos o WhatsApp com a sua mensagem. Se não abriu, '
-                    : 'O navegador bloqueou a janela. Toque para continuar: ';
-            });
-        })();
-    </script>
 
 </body>
 </html>

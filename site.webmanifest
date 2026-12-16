@@ -1,0 +1,13 @@
+{
+  "name": "Malu Banho e Tosa",
+  "short_name": "Malu",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#F9F5FC",
+  "theme_color": "#1B1026",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "Imagens/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

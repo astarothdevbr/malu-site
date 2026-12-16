@@ -3,169 +3,236 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <title>Contato | Malu Banho e Tosa em Uberlândia</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <meta name="description" content="Fale com a Malu Banho e Tosa: WhatsApp, endereço no bairro Granada, Uberlândia, Instagram e horários de atendimento.">
-    <meta name="theme-color" content="#542477">
+    <title>Contato | Malu Banho e Tosa em Uberlândia, bairro Granada</title>
+    <meta name="description" content="WhatsApp, telefone, endereço e rota da Malu Banho e Tosa: Rua Algas Marinhas, 265, Granada, Uberlândia (MG). Atendimento com hora marcada, de segunda a sábado.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#1B1026">
 
-    <!-- CONFIRMAR: trocar as URLs relativas por absolutas (https://seudominio.com.br/...) ao publicar -->
+    <!-- CONFIRMAR: ao publicar, trocar SEU-DOMINIO pelo domínio real -->
+    <link rel="canonical" href="https://SEU-DOMINIO/contato.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Malu Banho e Tosa">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://SEU-DOMINIO/contato.html">
     <meta property="og:title" content="Contato | Malu Banho e Tosa">
-    <meta property="og:description" content="WhatsApp, endereço e horários da Malu Banho e Tosa, no bairro Granada, em Uberlândia.">
-    <meta property="og:image" content="Imagens/spitz-feliz.jpg">
+    <meta property="og:description" content="WhatsApp, endereço e rota da Malu Banho e Tosa, no bairro Granada, em Uberlândia.">
+    <meta property="og:image" content="https://SEU-DOMINIO/Imagens/og-malu.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="Imagens/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
 
-    <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
+
+    <script src="js/boot.js"></script>
+    <script src="js/lenis.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "@id": "https://SEU-DOMINIO/contato.html#pagina",
+          "url": "https://SEU-DOMINIO/contato.html",
+          "name": "Contato da Malu Banho e Tosa",
+          "inLanguage": "pt-BR",
+          "about": { "@id": "https://SEU-DOMINIO/#negocio" },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://SEU-DOMINIO/" },
+              { "@type": "ListItem", "position": 2, "name": "Contato", "item": "https://SEU-DOMINIO/contato.html" }
+            ]
+          }
+        },
+        {
+          "@type": ["PetGroomer", "LocalBusiness"],
+          "@id": "https://SEU-DOMINIO/#negocio",
+          "name": "Malu Banho e Tosa",
+          "url": "https://SEU-DOMINIO/",
+          "telephone": "+55-34-99269-6754",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Algas Marinhas, 265",
+            "addressLocality": "Uberlândia",
+            "addressRegion": "MG",
+            "postalCode": "38410-668",
+            "addressCountry": "BR"
+          },
+          "geo": { "@type": "GeoCoordinates", "latitude": -18.9535625, "longitude": -48.2506473 },
+          "hasMap": "https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04",
+          "sameAs": ["https://www.instagram.com/malu.banhoetosa/"]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
 
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-estrela" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z" fill="currentColor"/></symbol>
+        <symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.9-1.6-2-1-1 .9a4.6 4.6 0 0 1-2.2-2.2l.9-1-1-2Z" fill="currentColor"/></symbol>
+    </svg>
+
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
     <!-- CABEÇALHO -->
-    <header class="header" id="inicio">
+    <header class="header" data-header>
+        <div class="header-in">
 
-        <a class="logo" href="index.html" aria-label="Malu Banho e Tosa, página inicial">
-            <span class="logo-icon" aria-hidden="true">M</span>
+            <a class="logo" href="index.html" aria-label="Malu Banho e Tosa, página inicial">
+                <span class="logo-marca" aria-hidden="true">M</span>
+                <span class="logo-texto">
+                    <strong>Malu</strong>
+                    <small>Banho e Tosa</small>
+                </span>
+            </a>
 
-            <span class="logo-text">
-                <strong>Malu</strong>
-                <small>Banho e Tosa</small>
-            </span>
-        </a>
-
-        <nav class="nav" aria-label="Navegação principal">
-            <a href="index.html">Início</a>
-            <a href="index.html#servicos">Serviços</a>
-            <a href="index.html#essencia">Nossa essência</a>
-            <a href="contato.html" aria-current="page">Contato</a>
-        </nav>
-
-        <details class="menu-mobile">
-            <summary>Menu</summary>
-            <nav aria-label="Navegação principal no celular">
-                <a href="index.html">Início</a>
+            <nav class="nav" aria-label="Navegação principal">
                 <a href="index.html#servicos">Serviços</a>
                 <a href="index.html#essencia">Nossa essência</a>
+                <a href="index.html#avaliacoes">Avaliações</a>
                 <a href="index.html#duvidas">Dúvidas</a>
                 <a href="contato.html" aria-current="page">Contato</a>
             </nav>
-        </details>
 
-        <a
-            class="botao botao-nav"
-            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
-        </a>
+            <a class="botao botao--claro botao--pequeno" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">
+                <span>Agendar</span>
+                <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
+            </a>
 
+            <details class="menu-mobile">
+                <summary aria-label="Abrir menu"><span class="menu-linhas" aria-hidden="true"></span><span class="menu-rotulo">Menu</span></summary>
+                <nav aria-label="Navegação principal no celular">
+                    <a href="index.html#servicos">Serviços</a>
+                    <a href="index.html#essencia">Nossa essência</a>
+                    <a href="index.html#avaliacoes">Avaliações</a>
+                    <a href="index.html#duvidas">Dúvidas</a>
+                    <a href="contato.html" aria-current="page">Contato</a>
+                </nav>
+            </details>
+
+        </div>
     </header>
 
 
     <main id="conteudo">
 
         <!-- APRESENTAÇÃO -->
-        <section class="contato-intro">
+        <section class="pagina-topo" aria-labelledby="titulo-contato-pagina">
+            <div class="pagina-topo-in">
 
-            <h1>
-                Fale com a Malu,<br>
-                <em>em Uberlândia.</em>
-            </h1>
+                <nav class="trilha-migalhas" aria-label="Você está em">
+                    <ol>
+                        <li><a href="index.html">Início</a></li>
+                        <li aria-current="page">Contato</li>
+                    </ol>
+                </nav>
 
-            <p>
-                Ficou com alguma dúvida ou quer agendar um horário?
-                Chame no WhatsApp: é a Renata e o Luiz quem respondem.
-            </p>
+                <h1 id="titulo-contato-pagina" class="titulo-hero" data-linhas>
+                    <span class="linha"><span>Fale com a Malu,</span></span>
+                    <span class="linha"><span><em>em Uberlândia.</em></span></span>
+                </h1>
 
-            <a
-                class="botao"
-                href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Malu%20Banho%20e%20Tosa."
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Conversar pelo WhatsApp <span aria-hidden="true">↗</span>
-            </a>
+                <p class="hero-resumo" data-entra>
+                    Ficou com alguma dúvida ou quer agendar um horário?
+                    Chame no WhatsApp: são a Renata e o Luiz que respondem.
+                </p>
 
+                <div class="hero-acoes" data-entra>
+                    <a class="botao botao--claro" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Malu%20Banho%20e%20Tosa." target="_blank" rel="noopener noreferrer">
+                        <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+                        <span>Conversar pelo WhatsApp</span>
+                    </a>
+                    <a class="botao botao--fantasma" href="tel:+5534992696754">Ligar (34) 99269-6754</a>
+                </div>
+
+            </div>
         </section>
 
 
         <!-- INFORMAÇÕES DE CONTATO -->
-        <section class="contato-info">
+        <section class="secao contato-pagina" aria-labelledby="titulo-onde">
 
-            <div class="secao-cabecalho">
-                <span class="secao-regra" aria-hidden="true"></span>
-
-                <h2>
-                    Onde nos encontrar<br>
-                    <em>e como falar.</em>
+            <div>
+                <h2 id="titulo-onde" class="titulo-secao" data-linhas>
+                    <span class="linha"><span>Onde nos encontrar</span></span>
+                    <span class="linha"><span><em>e como falar.</em></span></span>
                 </h2>
+
+                <dl class="contato-fatos" data-revela>
+                    <div>
+                        <dt>WhatsApp</dt>
+                        <dd>
+                            <a href="https://wa.me/5534992696754" target="_blank" rel="noopener noreferrer">(34) 99269-6754 · Luiz</a><br>
+                            <a href="https://wa.me/5534991776753" target="_blank" rel="noopener noreferrer">(34) 99177-6753 · Renata</a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Telefone</dt>
+                        <dd>
+                            <a href="tel:+5534992696754">(34) 99269-6754</a><br>
+                            <a href="tel:+5534991776753">(34) 99177-6753</a>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Endereço</dt>
+                        <dd>
+                            <address>
+                                Rua Algas Marinhas, 265<br>
+                                Granada · Uberlândia – MG<br>
+                                CEP 38410-668
+                            </address>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Atendimento</dt>
+                        <dd>Com hora marcada<br>Seg a sáb · consulte os horários</dd>
+                    </div>
+                </dl>
+
+                <div class="contato-acoes" data-revela>
+                    <a class="botao botao--contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Malu+Banho+e+Tosa%2C+R.+Algas+Marinhas%2C+265%2C+Granada%2C+Uberl%C3%A2ndia+-+MG%2C+38410-668" target="_blank" rel="noopener noreferrer">
+                        <span>Ver rota no Google Maps</span>
+                        <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
+                    </a>
+                    <a class="botao botao--contorno" href="https://www.instagram.com/malu.banhoetosa/" target="_blank" rel="noopener noreferrer">
+                        <span>Instagram @malu.banhoetosa</span>
+                        <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg>
+                    </a>
+                </div>
             </div>
 
-            <dl class="contato-fatos">
-                <div>
-                    <dt>WhatsApp</dt>
-                    <dd>
-                        <a href="https://wa.me/5534992696754">(34) 99269-6754 · Luiz</a>
-                        <a href="https://wa.me/5534992696753">(34) 99177-6753 · Renata</a>
-                        <a class="contato-ligar" href="tel:+5534992696754">Prefere ligar? (34) 99269-6754</a>
-                    </dd>
-                </div>
-                <div>
-                    <dt>Endereço</dt>
-                    <dd>
-                        Rua Algas Marinhas, 265<br>
-                        Granada · Uberlândia – MG<br>
-                        CEP 38410-668
-                    </dd>
-                </div>
-                <div>
-                    <dt>Atendimento</dt>
-                    <dd>
-                        Com hora marcada<br>
-                        Seg a sáb · consulte os horários
-                    </dd>
-                </div>
-            </dl>
-
-            <div class="contato-acoes">
-                <a
-                    class="botao botao--contorno"
-                    href="https://www.google.com/maps/dir/?api=1&destination=Malu+Banho+e+Tosa%2C+R.+Algas+Marinhas%2C+265%2C+Granada%2C+Uberl%C3%A2ndia+-+MG%2C+38410-668"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Ver rota no Google Maps <span aria-hidden="true">↗</span>
+            <aside class="contato-cartao" data-revela aria-label="Avaliações">
+                <a class="avaliacoes-nota" href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu" target="_blank" rel="noopener noreferrer">
+                    <span class="nota-grande">4,9</span>
+                    <span class="nota-detalhe">
+                        <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">
+                            <svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg><svg aria-hidden="true"><use href="#i-estrela"/></svg>
+                        </span>
+                        <span>101 avaliações no Google <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></span>
+                    </span>
                 </a>
-
-                <a
-                    class="botao botao--contorno"
-                    href="https://www.instagram.com/malu.banhoetosa/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Instagram @malu.banhoetosa <span aria-hidden="true">↗</span>
-                </a>
-            </div>
-
-            <p class="contato-prova">
-                <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">★★★★★</span>
-                <strong>4,9 de 5 · 101 avaliações no Google</strong> ·
-                <a href="https://www.google.com/maps/place/Malu+Banho+e+Tosa/@-18.9535625,-48.2506473,17z/data=!3m1!4b1!4m6!3m5!1s0x94a45b2784e4c5a5:0x49f22cab5916b58e!8m2!3d-18.9535625!4d-48.2506473!16s%2Fg%2F11fncr8j04?entry=ttu" target="_blank" rel="noopener noreferrer">ver no Google <span aria-hidden="true">↗</span></a>
-            </p>
-
-            <p class="contato-volta">
-                Dúvidas sobre preço, duração e hotelzinho?
-                <a href="index.html#duvidas">Veja as perguntas frequentes</a>.
-            </p>
+                <p>
+                    Dúvidas sobre preço, duração e hotelzinho?
+                    <a href="index.html#duvidas">Veja as perguntas frequentes</a>
+                    ou <a href="index.html#contato">peça um horário pelo formulário</a>.
+                </p>
+            </aside>
 
         </section>
 
@@ -174,49 +241,49 @@
 
     <!-- RODAPÉ -->
     <footer class="rodape">
+        <div class="rodape-in">
 
-        <div class="rodape-bloco">
-            <p class="rodape-nome">Malu Banho e Tosa</p>
-            <p class="rodape-frase">Cuidado especial. Amor em cada detalhe.</p>
-        </div>
+            <p class="rodape-marca" aria-hidden="true">Malu</p>
 
-        <div class="rodape-bloco">
-            <p>
-                <a href="https://wa.me/5534992696754">(34) 99269-6754 · Luiz</a><br>
-                <a href="https://wa.me/5534992696753">(34) 99177-6753 · Renata</a>
-            </p>
-            <p>
-                Rua Algas Marinhas, 265 · Granada<br>
-                Uberlândia – MG · 38410-668
-            </p>
-        </div>
+            <div class="rodape-grade">
+                <div class="rodape-bloco">
+                    <p class="rodape-nome">Malu Banho e Tosa</p>
+                    <p>Cuidado especial. Amor em cada detalhe.</p>
+                </div>
 
-        <div class="rodape-bloco">
-            <p>
-                <a href="index.html">Início</a> ·
-                <a href="index.html#servicos">Serviços</a> ·
-                <a href="index.html#essencia">Nossa essência</a> ·
-                <a href="contato.html">Contato</a>
-            </p>
-            <p>
-                <a href="https://www.instagram.com/malu.banhoetosa/">Instagram</a>
-            </p>
+                <div class="rodape-bloco">
+                    <p>
+                        <a href="https://wa.me/5534992696754" target="_blank" rel="noopener noreferrer">(34) 99269-6754 · Luiz</a><br>
+                        <a href="https://wa.me/5534991776753" target="_blank" rel="noopener noreferrer">(34) 99177-6753 · Renata</a>
+                    </p>
+                    <address>
+                        Rua Algas Marinhas, 265 · Granada<br>
+                        Uberlândia – MG · 38410-668
+                    </address>
+                </div>
+
+                <nav class="rodape-bloco" aria-label="Rodapé">
+                    <a href="index.html">Início</a>
+                    <a href="index.html#servicos">Serviços</a>
+                    <a href="index.html#essencia">Nossa essência</a>
+                    <a href="contato.html" aria-current="page">Contato</a>
+                    <a href="https://www.instagram.com/malu.banhoetosa/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </nav>
+            </div>
+
             <p class="rodape-copy">© 2026 Malu Banho e Tosa. Todos os direitos reservados.</p>
-        </div>
 
+        </div>
     </footer>
+
 
     <!-- AÇÕES FIXAS NO CELULAR -->
     <div class="barra-mobile">
-        <a
-            class="botao"
-            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            WhatsApp
+        <a class="botao botao--claro" href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">
+            <svg class="icone" aria-hidden="true"><use href="#i-whats"/></svg>
+            <span>WhatsApp</span>
         </a>
-        <a class="botao botao--contorno" href="index.html#contato">Agendar</a>
+        <a class="botao botao--fantasma" href="tel:+5534992696754">Ligar</a>
     </div>
 
 </body>
