@@ -912,9 +912,8 @@ p {
     will-change: transform;
 }
 
-.faixa-trilho span:nth-of-type(even) {
-    color: transparent;
-    -webkit-text-stroke: 1px var(--roxo-2);
+.faixa-trilho span {
+    color: var(--tinta);
 }
 
 .faixa-trilho i {
