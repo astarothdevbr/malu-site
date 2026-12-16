@@ -461,7 +461,7 @@
 
             var dia = limpo(dados.get('dia'), 40);
             var obs = limpo(dados.get('obs'), 120);
-            var mensagem = 'Olá! Quero agendar na Malu.\n'
+            var mensagem = 'Olá! Quero agendar na Malu Banho e Tosa.\n'
                 + 'Nome: ' + nome + '\n'
                 + 'Pet: ' + pet + '\n'
                 + 'Serviço: ' + servico + '\n'

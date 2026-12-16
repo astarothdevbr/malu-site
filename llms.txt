@@ -27,7 +27,7 @@
 - Preço: depende do porte do pet e do serviço. O valor é passado pelo WhatsApp antes de agendar.
 - Duração: combinada junto com o horário, para o tutor saber quando buscar.
 - Hotelzinho: enviar datas e necessidades do pet pelo WhatsApp para confirmar disponibilidade.
-- Vacinas: combinar cuidados e documentação com a Malu antes da estadia.
+- Vacinas: combinar cuidados e documentação com a gente antes da estadia.
 
 ## Páginas
 
