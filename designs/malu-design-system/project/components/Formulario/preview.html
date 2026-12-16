@@ -1,0 +1,60 @@
+<!-- @dsCard group="Formulário" height=620 -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Formulario</title></head>
+<body>
+<div style="padding:28px;">
+    <form class="agendar" style="max-width:820px;margin:0 auto;">
+        <p class="agendar-titulo">Pedir horário</p>
+        <p class="agendar-dica">Campos com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.</p>
+
+        <div class="campo">
+            <label for="pv-nome">Seu nome <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input id="pv-nome" type="text" required>
+        </div>
+        <div class="campo">
+            <label for="pv-pet">Nome do pet <span class="obrigatorio" aria-hidden="true">*</span></label>
+            <input id="pv-pet" type="text" required>
+        </div>
+        <div class="campo">
+            <label for="pv-servico">Serviço</label>
+            <select id="pv-servico">
+                <option value="">Escolha o serviço</option>
+                <option>Banho</option>
+                <option>Tosa bebê</option>
+                <option>Tosa geral e higiênica</option>
+                <option>Hidratação</option>
+                <option>Hotelzinho e creche</option>
+                <option>Não sei ainda</option>
+            </select>
+        </div>
+        <div class="campo">
+            <label for="pv-dia">Dia preferido</label>
+            <input id="pv-dia" type="text" placeholder="Ex.: sábado">
+        </div>
+        <div class="campo">
+            <label for="pv-periodo">Período</label>
+            <select id="pv-periodo">
+                <option>Manhã</option>
+                <option>Tarde</option>
+                <option>Indiferente</option>
+            </select>
+        </div>
+        <div class="campo">
+            <label for="pv-obs">Algo que a gente precise saber?</label>
+            <input id="pv-obs" type="text" placeholder="Porte, pelagem, se é ansioso">
+        </div>
+
+        <button class="botao" type="button">
+            <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.9-1.6-2-1-1 .9a4.6 4.6 0 0 1-2.2-2.2l.9-1-1-2Z" fill="currentColor"/></svg>
+            <span>Enviar pelo WhatsApp</span>
+        </button>
+
+        <p class="agendar-aviso">
+            <span>Prefere sem formulário?</span>
+            <a href="#">Chame direto no WhatsApp</a>
+        </p>
+    </form>
+</div>
+</body>
+</html>

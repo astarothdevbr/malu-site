@@ -1,0 +1,45 @@
+<!-- @dsCard height=288 -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Capa — Malu Banho e Tosa</title>
+<style>
+    html, body { margin: 0; background: var(--fundo); }
+    .capa { display: block; width: 960px; height: 288px; }
+    .bloco-roxo { fill: var(--roxo); }
+    .bloco-palco { fill: var(--palco); }
+    .bloco-lilas { fill: var(--lilas); }
+    .disco { fill: var(--acento-claro); }
+    .trilha { fill: none; stroke: var(--creme); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 2 9; opacity: .9; }
+    .parada { fill: var(--creme); }
+    .parada-acento { fill: var(--acento-claro); }
+    .pilula { fill: var(--creme); }
+    .nome { font-family: var(--font-display); font-weight: 480; font-size: 64px; letter-spacing: -0.02em; fill: var(--tinta); }
+    .tagline { font-family: var(--font-texto); font-weight: 400; font-size: 13px; fill: var(--apoio); }
+</style>
+</head>
+<body>
+<svg class="capa" viewBox="0 0 960 288" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Capa do sistema de design Malu Banho e Tosa">
+    <!--
+      Derivação
+      blocos: roxo (#542477) 220×240; lilas (#F1E8F7) 216×128; palco (#1B1026) 216×96; acento-claro (#D9B8F2) disco r=44; creme (#F6EFE4) pílula 96×16. Raio: raio-grande (32px) e raio (20px); passos: espaco-6 (24px) e espaco-4 (16px).
+      composição: um bloco alto com satélites à direita, tudo dentro da zona x=480–960; o nome fica embaixo à esquerda, sobre fundo.
+      padrão: a trilha pontilhada com paradas — o passeio do cão no palco (arcos e discos), em creme e acento-claro sobre roxo.
+      nome: 64px em Fraunces (duas linhas, ≤440px); tagline 13px Instrument Sans; margem esquerda espaco-8 (32px) + espaco-2 (8px).
+    -->
+    <rect class="bloco-roxo" x="480" y="24" width="220" height="240" rx="32"/>
+    <rect class="bloco-lilas" x="716" y="24" width="216" height="128" rx="32"/>
+    <rect class="bloco-palco" x="716" y="168" width="216" height="96" rx="20"/>
+    <circle class="disco" cx="838" cy="88" r="44"/>
+    <path class="trilha" d="M 516 228 C 560 218 596 176 630 144 C 660 116 690 96 716 82"/>
+    <circle class="parada" cx="540" cy="219" r="7"/>
+    <circle class="parada-acento" cx="606" cy="170" r="7"/>
+    <circle class="parada" cx="672" cy="112" r="7"/>
+    <circle class="parada-acento" cx="700" cy="92" r="6"/>
+    <rect class="pilula" x="748" y="200" width="152" height="20" rx="10"/>
+    <text class="nome" x="40" y="196"><tspan x="40" dy="0">Malu Banho</tspan><tspan x="40" dy="58">e Tosa</tspan></text>
+    <text class="tagline" x="40" y="276">Cuidado especial. Amor em cada detalhe.</text>
+</svg>
+</body>
+</html>

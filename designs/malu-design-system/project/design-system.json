@@ -1,0 +1,89 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-16T18:25:00Z"
+  },
+  "title": "Malu Banho e Tosa",
+  "namespace": "Malu",
+  "libraries": [],
+  "sections": {},
+  "groups": [
+    "Marca",
+    "Fotos",
+    "Icones"
+  ],
+  "assetGroups": {
+    "Marca": {
+      "name": "Marca",
+      "tile": "m",
+      "order": [
+        "simbolo-m.svg"
+      ],
+      "files": {
+        "simbolo-m.svg": {
+          "name": "simbolo-m.svg",
+          "blob": "95192bd89d344437408f85f83ce57d6a",
+          "size": 376,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Fotos": {
+      "name": "Fotos",
+      "tile": "m",
+      "order": [
+        "spitz-feliz.jpg",
+        "analu-avatar.webp",
+        "pacoca-avatar.webp"
+      ],
+      "files": {
+        "spitz-feliz.jpg": {
+          "name": "spitz-feliz.jpg",
+          "blob": "95b49ce12b3b20d4ad266c3b70383c9f",
+          "size": 71430,
+          "type": "image/jpeg"
+        },
+        "analu-avatar.webp": {
+          "name": "analu-avatar.webp",
+          "blob": "417f957ad598dbf3b427b280b9abaeb3",
+          "size": 11958,
+          "type": "image/webp"
+        },
+        "pacoca-avatar.webp": {
+          "name": "pacoca-avatar.webp",
+          "blob": "26d3a5fb64b583c78c6b1b50285e83a0",
+          "size": 8614,
+          "type": "image/webp"
+        }
+      }
+    },
+    "Icones": {
+      "name": "Icones",
+      "tile": "m",
+      "order": [
+        "icones.svg"
+      ],
+      "files": {
+        "icones.svg": {
+          "name": "icones.svg",
+          "blob": "e6536a6e22bbb77f5a1f0b2f1a258a6e",
+          "size": 901,
+          "type": "image/svg+xml"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Luiz",
+    "at": "2026-12-16T18:25:00Z",
+    "via": "DeepSeek Harness",
+    "note": "Sistema inicial criado a partir do site (main@823d03f)."
+  }
+}
