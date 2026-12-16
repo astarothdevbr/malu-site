@@ -1550,50 +1550,12 @@ h2 {
     stroke-dashoffset: 1;
 }
 
-.cao-contorno {
-    stroke: #2B1A10;
-    stroke-width: 3;
-    stroke-linejoin: round;
-    stroke-linecap: round;
+.cao-sombra {
+    fill: rgba(0, 0, 0, 0.3);
 }
 
-.cao-pelo {
-    fill: #E7A45C;
-}
-
-.cao-pelo-escuro {
-    fill: #D8924C;
-}
-
-.cao-creme {
-    fill: #F8E3C4;
-}
-
-.cao-olho {
-    fill: #2B1A10;
-}
-
-.cao-brilho {
-    fill: #FFFFFF;
-}
-
-.cao-rosa {
-    fill: #E8738A;
-}
-
-.cao-colar {
-    fill: #75469A;
-}
-
-.cao-traco {
-    fill: none;
-    stroke: #2B1A10;
-    stroke-width: 3;
-    stroke-linecap: round;
-}
-
-.cao-sombra ellipse {
-    fill: rgba(0, 0, 0, 0.32);
+.rota-cao image {
+    pointer-events: none;
 }
 
 /* O avental que entrega a próxima seção */

@@ -137,12 +137,7 @@
                 svg: svg,
                 paths: Array.prototype.slice.call(svg.querySelectorAll('.perna')),
                 dog: svg.querySelector('.rota-cao'),
-                tail: svg.querySelector('.cao-rabo'),
-                t1: svg.querySelector('.cao-pata--t1'),
-                t2: svg.querySelector('.cao-pata--t2'),
-                f1: svg.querySelector('.cao-pata--f1'),
-                f2: svg.querySelector('.cao-pata--f2'),
-                scale: mqMobile.matches ? 0.95 : 1.2
+                scale: mqMobile.matches ? 1.1 : 1.35
             };
         }
 
@@ -160,11 +155,6 @@
             bars.forEach(function (b, n) { b.classList.toggle('ativo', n <= i); });
         }
 
-        function rotate(el, angle, cx, cy) {
-            if (!el) return;
-            el.setAttribute('transform', 'rotate(' + angle.toFixed(2) + ' ' + cx + ' ' + cy + ')');
-        }
-
         function render(p) {
             var apronT = easeOutCubic(range(p, WINDOW_APRON[0], WINDOW_APRON[1]));
             apron.style.transform = 'translateY(' + ((1 - apronT) * 100).toFixed(2) + '%)';
@@ -175,9 +165,8 @@
             var active = Math.min(bound.paths.length - 1, Math.max(0, Math.floor(u)));
 
             var phase = u * 11;
-            var swing = reduce ? 0 : Math.sin(phase) * 21;
-            var wag = reduce ? 0 : Math.sin(phase * 2) * 15;
-            var bob = reduce ? 0 : Math.abs(Math.sin(phase)) * 3;
+            var bob = reduce ? 0 : Math.abs(Math.sin(phase)) * 5;
+            var tilt = reduce ? 0 : Math.sin(phase) * 3.2;
 
             bound.paths.forEach(function (path, i) {
                 var k = easeOutCubic(clamp(u - i));
@@ -188,16 +177,10 @@
                     var pt = path.getPointAtLength(len * Math.min(1, k));
                     bound.dog.setAttribute(
                         'transform',
-                        'translate(' + pt.x.toFixed(2) + ' ' + (pt.y - bob).toFixed(2) + ') scale(' + bound.scale + ')'
+                        'translate(' + pt.x.toFixed(2) + ' ' + (pt.y - bob).toFixed(2) + ') rotate(' + tilt.toFixed(2) + ') scale(' + bound.scale + ')'
                     );
                 }
             });
-
-            rotate(bound.t1, swing, -34, -40);
-            rotate(bound.t2, -swing, -10, -40);
-            rotate(bound.f1, -swing, 30, -40);
-            rotate(bound.f2, swing, 52, -40);
-            rotate(bound.tail, wag, -60, -74);
 
             setStep(active);
         }
