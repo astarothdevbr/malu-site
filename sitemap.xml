@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CONFIRMAR: trocar SEU-DOMINIO pelo domínio real -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://SEU-DOMINIO/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://SEU-DOMINIO/contato.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+</urlset>
