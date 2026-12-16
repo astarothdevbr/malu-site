@@ -22,7 +22,9 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
     <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="style.css">
+    <script src="scroll.js" defer></script>
 
     <script type="application/ld+json">
     {
@@ -93,78 +95,193 @@
 
     <main id="conteudo">
 
-        <!-- BANNER PRINCIPAL -->
-        <section class="hero">
+        <!-- PALCO DE ROLAGEM: O PASSEIO DO CÃOZINHO -->
+        <section class="palco" id="passeio" aria-labelledby="titulo-passeio">
+            <div class="palco-pin">
 
-            <div class="hero-texto">
+                <div class="palco-copia">
 
-                <h1>
-                    Banho e tosa em Uberlândia,<br>
-                    <em>com hora marcada.</em>
-                </h1>
+                    <h1 id="titulo-passeio">
+                        Banho e tosa em Uberlândia,<br>
+                        com <em>hora marcada</em>.
+                    </h1>
 
-                <p class="hero-resumo">
-                    No Jardim Botânico, a Renata e o Luiz recebem seu pet para
-                    banho, tosa, hidratação e hotelzinho, com carinho em cada detalhe.
-                </p>
+                    <p class="hero-resumo">
+                        A Renata e o Luiz recebem seu pet para banho, tosa,
+                        hidratação e hotelzinho, com carinho em cada detalhe.
+                    </p>
 
-                <div class="hero-botoes">
+                    <div class="hero-botoes">
 
-                    <a
-                        class="botao"
-                        href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
-                    </a>
+                        <a
+                            class="botao botao--claro"
+                            href="https://wa.me/5534992696754?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Malu.%20Meu%20pet%20%C3%A9%3A%20"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Agendar pelo WhatsApp <span aria-hidden="true">↗</span>
+                        </a>
 
-                    <a class="link-secundario" href="#servicos">
-                        Conheça os serviços
-                    </a>
+                        <a class="botao botao--fantasma" href="#servicos">
+                            Conheça os serviços
+                        </a>
+
+                    </div>
+
+                    <p class="palco-prova">
+                        <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">★★★★★</span>
+                        <span>4,9 de 5 no Google</span>
+                        <span class="palco-prova-sep" aria-hidden="true">·</span>
+                        <a
+                            href="https://www.google.com/maps/search/?api=1&query=Malu+Banho+e+Tosa+Uberl%C3%A2ndia"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver avaliações
+                        </a>
+                    </p>
 
                 </div>
 
-                <ul class="hero-fatos">
-                    <li>Atendimento com hora marcada</li>
-                    <li>Jardim Botânico · Uberlândia</li>
-                </ul>
+                <aside class="rota-painel" aria-live="polite">
+                    <h2 class="rota-titulo">Banho</h2>
+                    <p class="rota-texto">Higiene e carinho para deixar seu pet limpinho e confortável.</p>
+                    <a
+                        class="rota-link"
+                        href="https://wa.me/5534992696754?text=Ol%C3%A1!%20Quero%20agendar%20um%20banho."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Agendar banho ↗
+                    </a>
+                    <p class="rota-indice"><span class="rota-num">01</span> / 04 — o passeio</p>
+                    <p class="rota-barras" aria-hidden="true">
+                        <span class="ativo"></span><span></span><span></span><span></span>
+                    </p>
+                </aside>
+
+                <div class="palco-trilha" aria-hidden="true">
+
+                    <!-- rota larga: desktop -->
+                    <svg class="rota-svg rota-svg--desktop" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax meet" focusable="false">
+                        <g class="rota-fantasma">
+                            <path d="M 70 330 C 170 360 250 280 360 280 C 470 280 520 190 650 200 C 770 210 820 320 940 320 C 1030 320 1080 250 1120 200" />
+                        </g>
+                        <g class="rota-pernas">
+                            <path class="perna" pathLength="1" d="M 70 330 C 170 360 250 280 360 280" />
+                            <path class="perna" pathLength="1" d="M 360 280 C 470 280 520 190 650 200" />
+                            <path class="perna" pathLength="1" d="M 650 200 C 770 210 820 320 940 320" />
+                            <path class="perna" pathLength="1" d="M 940 320 C 1030 320 1080 250 1120 200" />
+                        </g>
+
+                        <g class="rota-cao" transform="translate(70 330)">
+                            <g class="cao-sombra"><ellipse cx="6" cy="2" rx="74" ry="10" /></g>
+
+                            <g class="cao-rabo">
+                                <path class="cao-pelo cao-contorno" d="M -62 -70 C -90 -78 -110 -108 -96 -132 C -88 -146 -70 -140 -70 -124 C -70 -112 -62 -100 -58 -88 Z" />
+                            </g>
+
+                            <g class="cao-pata cao-pata--t1">
+                                <rect class="cao-pelo-escuro cao-contorno" x="-42" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="-34" cy="-3" rx="12" ry="6" />
+                            </g>
+                            <g class="cao-pata cao-pata--t2">
+                                <rect class="cao-pelo-escuro cao-contorno" x="-18" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="-10" cy="-3" rx="12" ry="6" />
+                            </g>
+
+                            <ellipse class="cao-pelo cao-contorno" cx="0" cy="-66" rx="66" ry="36" />
+                            <ellipse class="cao-creme" cx="12" cy="-52" rx="42" ry="18" opacity="0.9" />
+
+                            <g class="cao-pata cao-pata--f1">
+                                <rect class="cao-pelo cao-contorno" x="22" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="30" cy="-3" rx="12" ry="6" />
+                            </g>
+                            <g class="cao-pata cao-pata--f2">
+                                <rect class="cao-pelo-escuro cao-contorno" x="44" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="52" cy="-3" rx="12" ry="6" />
+                            </g>
+
+                            <g class="cao-cabeca">
+                                <path class="cao-pelo-escuro cao-contorno" d="M 46 -122 L 50 -160 L 76 -134 Z" />
+                                <circle class="cao-pelo cao-contorno" cx="68" cy="-104" r="36" />
+                                <ellipse class="cao-creme cao-contorno" cx="96" cy="-92" rx="26" ry="20" />
+                                <circle class="cao-olho" cx="76" cy="-110" r="5.5" />
+                                <circle class="cao-brilho" cx="78" cy="-112" r="1.8" />
+                                <ellipse class="cao-olho" cx="112" cy="-100" rx="7" ry="5.5" />
+                                <path class="cao-traco" d="M 104 -90 Q 94 -82 84 -90" />
+                                <path class="cao-rosa cao-contorno" d="M 97 -86 Q 104 -70 96 -63 Q 86 -66 90 -86 Z" />
+                                <path class="cao-colar cao-contorno" d="M 54 -78 L 80 -78 L 66 -50 Z" />
+                            </g>
+                        </g>
+                    </svg>
+
+                    <!-- rota compacta: celular -->
+                    <svg class="rota-svg rota-svg--mobile" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid meet" focusable="false">
+                        <g class="rota-fantasma">
+                            <path d="M 110 300 C 160 320 180 280 220 280 C 280 280 290 200 340 180 C 390 170 400 240 440 250 C 460 220 470 190 480 170" />
+                        </g>
+                        <g class="rota-pernas">
+                            <path class="perna" pathLength="1" d="M 110 300 C 160 320 180 280 220 280" />
+                            <path class="perna" pathLength="1" d="M 220 280 C 280 280 290 200 340 180" />
+                            <path class="perna" pathLength="1" d="M 340 180 C 390 170 400 240 440 250" />
+                            <path class="perna" pathLength="1" d="M 440 250 C 460 220 470 190 480 170" />
+                        </g>
+
+                        <g class="rota-cao" transform="translate(110 300) scale(0.85)">
+                            <g class="cao-sombra"><ellipse cx="6" cy="2" rx="74" ry="10" /></g>
+
+                            <g class="cao-rabo">
+                                <path class="cao-pelo cao-contorno" d="M -62 -70 C -90 -78 -110 -108 -96 -132 C -88 -146 -70 -140 -70 -124 C -70 -112 -62 -100 -58 -88 Z" />
+                            </g>
+
+                            <g class="cao-pata cao-pata--t1">
+                                <rect class="cao-pelo-escuro cao-contorno" x="-42" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="-34" cy="-3" rx="12" ry="6" />
+                            </g>
+                            <g class="cao-pata cao-pata--t2">
+                                <rect class="cao-pelo-escuro cao-contorno" x="-18" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="-10" cy="-3" rx="12" ry="6" />
+                            </g>
+
+                            <ellipse class="cao-pelo cao-contorno" cx="0" cy="-66" rx="66" ry="36" />
+                            <ellipse class="cao-creme" cx="12" cy="-52" rx="42" ry="18" opacity="0.9" />
+
+                            <g class="cao-pata cao-pata--f1">
+                                <rect class="cao-pelo cao-contorno" x="22" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="30" cy="-3" rx="12" ry="6" />
+                            </g>
+                            <g class="cao-pata cao-pata--f2">
+                                <rect class="cao-pelo-escuro cao-contorno" x="44" y="-46" width="16" height="46" rx="8" />
+                                <ellipse class="cao-creme cao-contorno" cx="52" cy="-3" rx="12" ry="6" />
+                            </g>
+
+                            <g class="cao-cabeca">
+                                <path class="cao-pelo-escuro cao-contorno" d="M 46 -122 L 50 -160 L 76 -134 Z" />
+                                <circle class="cao-pelo cao-contorno" cx="68" cy="-104" r="36" />
+                                <ellipse class="cao-creme cao-contorno" cx="96" cy="-92" rx="26" ry="20" />
+                                <circle class="cao-olho" cx="76" cy="-110" r="5.5" />
+                                <circle class="cao-brilho" cx="78" cy="-112" r="1.8" />
+                                <ellipse class="cao-olho" cx="112" cy="-100" rx="7" ry="5.5" />
+                                <path class="cao-traco" d="M 104 -90 Q 94 -82 84 -90" />
+                                <path class="cao-rosa cao-contorno" d="M 97 -86 Q 104 -70 96 -63 Q 86 -66 90 -86 Z" />
+                                <path class="cao-colar cao-contorno" d="M 54 -78 L 80 -78 L 66 -50 Z" />
+                            </g>
+                        </g>
+                    </svg>
+
+                </div>
+
+                <div class="palco-apron" aria-hidden="true"></div>
 
             </div>
-
-            <!-- PROVA SOCIAL NA PRIMEIRA TELA -->
-            <aside class="prova" aria-label="Avaliação dos clientes">
-
-                <p class="prova-nota">
-                    <span class="estrelas" role="img" aria-label="Nota 4,9 de 5">★★★★★</span>
-                    <strong>4,9 de 5</strong>
-                </p>
-
-                <blockquote class="prova-citacao">
-                    “Muito atencioso e gentil, principalmente com a minha xodó.”
-                </blockquote>
-
-                <p class="prova-autora">— Analu</p>
-
-                <!-- CONFIRMAR: número de avaliações e link do perfil no Google -->
-                <a
-                    class="prova-link"
-                    href="https://www.google.com/maps/search/?api=1&query=Malu+Banho+e+Tosa+Uberl%C3%A2ndia"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Ver avaliações no Google <span aria-hidden="true">↗</span>
-                </a>
-
-            </aside>
-
         </section>
 
 
         <!-- SERVIÇOS -->
         <section class="servicos" id="servicos">
 
-            <div class="secao-cabecalho">
+            <div class="secao-cabecalho" data-reveal>
                 <span class="secao-regra" aria-hidden="true"></span>
 
                 <h2>
@@ -178,7 +295,7 @@
                 </p>
             </div>
 
-            <div class="servicos-lista">
+            <div class="servicos-lista" data-reveal>
 
                 <article class="servico-card">
                     <a
@@ -266,7 +383,7 @@
         <!-- SOBRE A MALU -->
         <section class="sobre" id="essencia">
 
-            <div class="sobre-texto">
+            <div class="sobre-texto" data-reveal>
                 <h2>
                     Seu pet merece<br>
                     <em>cuidado de verdade.</em>
@@ -294,7 +411,7 @@
                 </a>
             </div>
 
-            <figure class="sobre-figura">
+            <figure class="sobre-figura" data-reveal style="--i: 1">
                 <img
                     src="Imagens/spitzcapa.jpg"
                     alt="Spitz da Malu Banho e Tosa, com a marca da loja ao fundo"
@@ -312,7 +429,7 @@
         <!-- AVALIAÇÕES -->
         <section class="avaliacoes" id="avaliacoes">
 
-            <div class="secao-cabecalho">
+            <div class="secao-cabecalho" data-reveal>
                 <span class="secao-regra" aria-hidden="true"></span>
 
                 <h2>
@@ -326,7 +443,7 @@
                 </p>
             </div>
 
-            <div class="avaliacoes-lista">
+            <div class="avaliacoes-lista" data-reveal>
 
                 <figure class="avaliacao">
                     <img
@@ -369,7 +486,7 @@
         <!-- PERGUNTAS FREQUENTES -->
         <section class="faq" id="duvidas">
 
-            <div class="secao-cabecalho">
+            <div class="secao-cabecalho" data-reveal>
                 <span class="secao-regra" aria-hidden="true"></span>
 
                 <h2>
@@ -378,7 +495,7 @@
                 </h2>
             </div>
 
-            <div class="faq-lista">
+            <div class="faq-lista" data-reveal>
 
                 <!-- CONFIRMAR: respostas de preço, duração e vacinas com a dona -->
                 <details class="faq-item">
@@ -423,7 +540,7 @@
         <!-- CONTATO -->
         <section class="contato" id="contato">
 
-            <div class="secao-cabecalho">
+            <div class="secao-cabecalho" data-reveal>
                 <span class="secao-regra" aria-hidden="true"></span>
 
                 <h2>
@@ -437,7 +554,7 @@
                 </p>
             </div>
 
-            <dl class="contato-fatos">
+            <dl class="contato-fatos" data-reveal>
                 <div>
                     <dt>WhatsApp</dt>
                     <dd>
@@ -459,7 +576,7 @@
                 </div>
             </dl>
 
-            <form class="agendar" id="form-agendar" novalidate>
+            <form class="agendar" id="form-agendar" novalidate data-reveal>
 
                 <p class="agendar-dica">
                     Campos com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.

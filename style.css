@@ -1275,3 +1275,474 @@ h2 em {
         transform: none;
     }
 }
+
+/* =====================================
+   PALCO DE ROLAGEM (padrão Scrolltide)
+   Um momento de scroll: um cãozinho feliz corre pela trilha
+   banho → tosa → hidratação → hotelzinho enquanto o
+   caminho se desenha e a próxima seção sobe por cima.
+===================================== */
+
+:root {
+    --palco: #1B1026;
+    --creme: #F6EFE4;
+    --creme-suave: #D8CAE6;
+    --acento-claro: #D9B8F2;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+.botao {
+    border-radius: 999px;
+}
+
+h1 {
+    font-size: clamp(34px, 5.2vw, 76px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+}
+
+h2 {
+    font-size: clamp(30px, 4.6vw, 56px);
+    line-height: 1.02;
+}
+
+.secao-cabecalho {
+    max-width: 780px;
+}
+
+.servico-card,
+.avaliacao,
+.prova,
+.sobre-figura,
+.agendar {
+    border-radius: 28px;
+}
+
+/* Revelações: só escondem depois que o JS marca <html class="js"> */
+.js [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0);
+    transition:
+        opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+.js [data-reveal].is-in {
+    opacity: 1;
+    transform: none;
+}
+
+/* O palco */
+.palco {
+    position: relative;
+    height: 380svh;
+    background-color: var(--palco);
+    color: var(--creme);
+}
+
+.palco-pin {
+    position: sticky;
+    top: var(--altura-header);
+    height: calc(100svh - var(--altura-header));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 48px;
+    row-gap: 8px;
+    padding: 40px 5% 0;
+    overflow: hidden;
+}
+
+.palco-copia {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    max-width: 700px;
+}
+
+.palco h1 {
+    margin: 0 0 16px;
+    color: var(--creme);
+    font-size: clamp(34px, 5vw, 72px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+}
+
+.palco h1 em {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--acento-claro);
+}
+
+.palco .hero-resumo {
+    max-width: 480px;
+    margin: 0 0 20px;
+    color: var(--creme-suave);
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.palco .hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+}
+
+.botao--claro {
+    background-color: var(--creme);
+    color: #221028;
+}
+
+.botao--claro:hover {
+    background-color: #fff;
+    color: #221028;
+}
+
+.botao--fantasma {
+    background-color: transparent;
+    color: var(--creme);
+    border: 1px solid rgba(246, 239, 228, 0.4);
+}
+
+.botao--fantasma:hover {
+    background-color: rgba(246, 239, 228, 0.1);
+    color: var(--creme);
+}
+
+.palco-prova {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--creme-suave);
+}
+
+.palco .estrelas {
+    color: #F2C66D;
+}
+
+.palco-prova a {
+    color: var(--acento-claro);
+    text-underline-offset: 4px;
+}
+
+/* Painel que conta o passo do passeio */
+.rota-painel {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    padding: 20px 22px 18px;
+    background-color: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 28px;
+}
+
+.rota-indice {
+    margin: 10px 0 4px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--acento-claro);
+}
+
+.rota-titulo {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: clamp(24px, 2.2vw, 32px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+}
+
+.rota-texto {
+    margin: 0 0 10px;
+    color: var(--creme-suave);
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+.rota-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--acento-claro);
+    text-underline-offset: 5px;
+}
+
+.rota-barras {
+    display: flex;
+    gap: 6px;
+    margin: 8px 0 0;
+}
+
+.rota-barras span {
+    flex: 1 1 0;
+    height: 3px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.rota-barras span.ativo {
+    background-color: var(--acento-claro);
+}
+
+/* A trilha e o cãozinho */
+.palco-trilha {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    position: relative;
+    min-height: 0;
+}
+
+.rota-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.rota-svg--mobile {
+    display: none;
+}
+
+.rota-fantasma {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.18);
+    stroke-width: 2;
+    stroke-dasharray: 2 10;
+    stroke-linecap: round;
+}
+
+.rota-pernas {
+    fill: none;
+    stroke: var(--acento-claro);
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+/* Sem JavaScript a trilha já aparece inteira */
+.perna {
+    stroke-dasharray: 1 1;
+    stroke-dashoffset: 0;
+}
+
+.js .perna {
+    stroke-dashoffset: 1;
+}
+
+.cao-contorno {
+    stroke: #2B1A10;
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.cao-pelo {
+    fill: #E7A45C;
+}
+
+.cao-pelo-escuro {
+    fill: #D8924C;
+}
+
+.cao-creme {
+    fill: #F8E3C4;
+}
+
+.cao-olho {
+    fill: #2B1A10;
+}
+
+.cao-brilho {
+    fill: #FFFFFF;
+}
+
+.cao-rosa {
+    fill: #E8738A;
+}
+
+.cao-colar {
+    fill: #75469A;
+}
+
+.cao-traco {
+    fill: none;
+    stroke: #2B1A10;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+.cao-sombra ellipse {
+    fill: rgba(0, 0, 0, 0.32);
+}
+
+/* O avental que entrega a próxima seção */
+.palco-apron {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+    height: 100%;
+    background-color: var(--lilas);
+    border-radius: 32px 32px 0 0;
+    transform: translateY(100%);
+    pointer-events: none;
+}
+
+/* Tablet / celular: palco em coluna */
+@media (max-width: 820px) {
+
+    .rota-svg--desktop {
+        display: none;
+    }
+
+    .rota-svg--mobile {
+        display: block;
+    }
+
+    .palco {
+        height: 320svh;
+    }
+
+    .palco-pin {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px 20px 0;
+    }
+
+    .palco-copia {
+        max-width: none;
+    }
+
+    .palco h1 {
+        margin-bottom: 10px;
+        font-size: clamp(30px, 8.4vw, 42px);
+    }
+
+    .palco .hero-resumo {
+        max-width: none;
+        margin-bottom: 10px;
+        font-size: 14.5px;
+        line-height: 1.45;
+    }
+
+    .palco .hero-botoes {
+        gap: 10px;
+        margin-bottom: 8px;
+    }
+
+    .palco .hero-botoes .botao {
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    .palco-prova {
+        font-size: 11.5px;
+    }
+
+    .rota-painel {
+        order: 3;
+        padding: 14px 16px 12px;
+        border-radius: 22px;
+    }
+
+    .rota-titulo {
+        margin-bottom: 4px;
+        font-size: 21px;
+    }
+
+    .rota-texto {
+        margin-bottom: 4px;
+        font-size: 13.5px;
+        line-height: 1.45;
+    }
+
+    .rota-link {
+        min-height: 40px;
+        font-size: 13.5px;
+    }
+
+    .palco-trilha {
+        order: 4;
+        flex: 1 1 auto;
+        min-height: 130px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .palco-copia {
+        order: 1;
+    }
+
+    .palco h1 {
+        margin-bottom: 8px;
+        font-size: clamp(28px, 8vw, 38px);
+    }
+
+    .palco .hero-botoes {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 8px;
+    }
+
+    .palco .hero-botoes .botao {
+        min-height: 42px;
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .palco-prova {
+        gap: 6px;
+        font-size: 11.5px;
+    }
+
+    .rota-painel {
+        order: 2;
+    }
+
+    .palco-trilha {
+        order: 3;
+    }
+
+    .palco {
+        height: 300svh;
+    }
+
+    .palco-pin {
+        padding-bottom: 84px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .js [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
