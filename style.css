@@ -1708,3 +1708,16 @@ h2 {
         transition: none;
     }
 }
+
+
+/* Nota de avaliacoes como link para o perfil do Google */
+a.avaliacoes-nota {
+    flex-wrap: wrap;
+    text-decoration: underline;
+    text-decoration-color: var(--roxo-2);
+    text-underline-offset: 4px;
+}
+
+a.avaliacoes-nota:hover {
+    color: var(--roxo);
+}
